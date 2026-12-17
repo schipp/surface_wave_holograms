@@ -1,5 +1,7 @@
 # Surface-Wave Holograms in Dense Arrays and Their Source–Structure Ambiguity
 
+[![Figure 2. A plane reference wave and a circular scattered wave interfere, producing curved fringes in the surface-wave hologram.](figures/fig02_simple_hologram.png)](notebooks/fig02_simple_hologram.ipynb)
+
 This repository accompanies [our paper](https://doi.org/PLACEHOLDER) by Sven Schippkus, Petr Kolínský and Céline Hadziioannou. The notebooks show how we produced the figures and calculated the values in the paper.
 
 ## Abstract
@@ -34,7 +36,7 @@ Public seismic data centres provide the recordings and instrument responses for 
 
 ### Vienna Basin (Figures 6 and 9)
 
-Download the [ambient-noise correlations](https://doi.org/10.25592/uhhfdm.22308) for 31 master stations and 4,906 receivers from the University of Hamburg Research Data Repository. Place the `correlations_*.npz` files in [data/omv/](data/omv).
+Download the [ambient-noise correlations](https://doi.org/10.25592/uhhfdm.22308) for 31 master stations and 4,906 receivers from the University of Hamburg Research Data Repository. The correlations are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Place the `correlations_*.npz` files in [data/omv/](data/omv).
 
 Figures 6 and 9 show the wavefield for master station GDT. By changing the master station we can follow how the arrival times change across the array and locate a second source of seismic noise.
 
