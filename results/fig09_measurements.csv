@@ -1,0 +1,58 @@
+quantity,value,description
+separability_excluded_near_master,400.0,"Sec. 4.3, Fig. 9: nodes within L_c/2 of GDT"
+separability_excluded_mixed_branches_only,964.0,"Sec. 4.3, Fig. 9: further nodes where the turbines contribute to different branches"
+separability_excluded_zero_lag_only,1851.0,"Sec. 4.3, Fig. 9: further nodes with a turbine within 3 km of zero lapse time"
+separability_separable_all_nodes,1691.0,"Sec. 4.3, Fig. 9: separable nodes of 4906 (before outlier removal)"
+master_turbine_distance_min_km,4.697095701058385,Sec. 4.3: radius of the smallest branch-change circle
+master_turbine_distance_max_km,6.864453663039399,Sec. 4.3: radius of the largest branch-change circle
+zero_lag_band_amplitude,4.714338048238925,Sec. 4.3: amplitude (direct wave = 1) whose envelope decays to the direct-wave level 6 s (3 km) from zero lapse time
+farm_wave_behind_master_n_250m,99.0,Sec. 4.3: nodes behind GDT within 0.25 km of the line through the wind farm
+farm_wave_behind_master_ratio_250m,6.1934062541301085,"Sec. 4.3: simulated wind-farm wave / direct wave on the causal branch, median of those nodes"
+farm_wave_behind_master_n_500m,197.0,Sec. 4.3: nodes behind GDT within 0.5 km of the line through the wind farm
+farm_wave_behind_master_ratio_500m,6.11753471006153,"Sec. 4.3: simulated wind-farm wave / direct wave on the causal branch, median of those nodes"
+farm_wave_leakage_lapse_s,6.484529648823521,Sec. 4.3: lapse time where that wave decays to the direct-wave level on the other branch
+farm_wave_behind_master_n_1000m,384.0,Sec. 4.3: nodes behind GDT within 1.0 km of the line through the wind farm
+farm_wave_behind_master_ratio_1000m,5.958178118820519,"Sec. 4.3: simulated wind-farm wave / direct wave on the causal branch, median of those nodes"
+gdt_band_n_stations,169.0,"Sec. 4.3, Fig. 9c: separable stations (GDT) in the top decile of S (the band southwest of the master)"
+gdt_band_azimuth_deg,241.08671488147536,Sec. 4.3: median azimuth of the band seen from GDT (southwest)
+gdt_band_windfarm_lag_s,15.694490487415287,"Sec. 4.3: lapse time of the wind-farm wave at the band, causal branch"
+gdt_band_anticausal_peak_minus_converging_s,0.6583162719617768,"Sec. 4.3: anti-causal envelope peak minus lapse time of the converging direct wave -d/c at the band, median"
+gdt_band_anticausal_peak_within_3s_fraction,0.8698224852071006,Sec. 4.3: fraction of band stations whose anti-causal peak lies within 3 s of -d/c
+gdt_band_converging_excess,2.37597571415241,"Sec. 4.3: envelope at -d/c over the fitted direct wave at the band, median"
+gdt_comparison_converging_excess,0.5435721258938181,"Sec. 4.3: the same at the other separable stations of the same distance range, median"
+cluster_n_stations,130.0,Band receivers west of x = −4 km
+band_direction_deg,241.0,Sec. 4.3: direction of the band from GDT used for the direction test
+converging_excess_on_line_median,1.9777260276364208,"Sec. 4.3: E- excess at the cluster, masters whose band direction passes within 15 deg of the cluster (west-southwest of the master)"
+converging_excess_on_line_n,8.0,Sec. 4.3: number of those masters
+converging_excess_off_line_median,1.174471278237613,"Sec. 4.3: E- excess, masters more than 30 deg off"
+converging_excess_off_line_n,12.0,Sec. 4.3: number of those masters
+diverging_excess_median,1.1495946524466287,"Sec. 4.3: E+ excess at the cluster, all masters with clean stations (text: diverging wave close to the direct-wave level)"
+diverging_excess_n,14.0,Sec. 4.3: number of those masters
+converging_excess_spearman_rho,-0.5569230769230769,Sec. 4.3: Spearman correlation of E- excess with the angle off the band direction
+converging_excess_spearman_p,0.0038313877602207695,Sec. 4.3: p value of that correlation
+grid_n_masters,31.0,Sec. 4.3: master stations used in the grid search (text: 31)
+grid_best_x_km,-11.0,"Sec. 4.3: best source position, x (array centre = 0)"
+grid_best_y_km,-6.0,"Sec. 4.3: best source position, y"
+grid_best_azimuth_deg,241.3895403340348,Sec. 4.3: azimuth of the best position from the array centre
+grid_best_distance_km,12.529964086141668,Sec. 4.3: distance of the best position from the array centre
+grid_best_score,0.09697049861742348,Sec. 4.3: mean correlation at the best position
+grid_near_best_azimuth_min_deg,236.3099324740202,Sec. 4.3: azimuth range of grid points within 0.01 of the best score
+grid_near_best_azimuth_max_deg,248.19859051364818,Sec. 4.3: azimuth range of grid points within 0.01 of the best score
+grid_near_best_distance_min_km,9.848857801796104,Sec. 4.3: distance range of those grid points
+grid_near_best_distance_max_km,25.942243542145693,Sec. 4.3: distance range of those grid points
+bootstrap_azimuth_p5_deg,23.19859051364819,Sec. 4.3: 5th percentile of the azimuth of the bootstrap maxima (text: west-southwest)
+bootstrap_distance_p5_km,7.280109889280518,Sec. 4.3: 5th percentile of the distance of the bootstrap maxima from the array centre (text: about 12 km)
+bootstrap_azimuth_p50_deg,241.3895403340348,Sec. 4.3: 50th percentile of the azimuth of the bootstrap maxima (text: west-southwest)
+bootstrap_distance_p50_km,11.872474881642587,Sec. 4.3: 50th percentile of the distance of the bootstrap maxima from the array centre (text: about 12 km)
+bootstrap_azimuth_p95_deg,243.43494882292202,Sec. 4.3: 95th percentile of the azimuth of the bootstrap maxima (text: west-southwest)
+bootstrap_distance_p95_km,13.416407864998739,Sec. 4.3: 95th percentile of the distance of the bootstrap maxima from the array centre (text: about 12 km)
+second_farm_azimuth_deg,245.73210912190257,Sec. 4.3: azimuth of the Deutsch-Wagram/Grossengersdorf turbines (centroid) from the array centre
+second_farm_distance_km,11.63819837979838,Sec. 4.3: their distance from the array centre
+second_farm_distance_to_best_km,1.2777072888408283,Sec. 4.3: distance between their centroid and the best grid position
+bootstrap_within_3km_of_second_farm,0.88,Sec. 4.3: fraction of bootstrap maxima within 3 km of their centroid (where additional wind farms are located)
+second_farm_n_turbines,10.0,Sec. 4.3 and Discussion: turbines of the wind farm west-southwest of the array
+both_farms_gdt_same_branch_beyond_lc2,304.0,Discussion: kept nodes (GDT) beyond L_c/2 where all turbines of both farms contribute to one branch
+both_farms_gdt_separable,0.0,Discussion: separable kept nodes (GDT) with both wind farms
+band_separable_both_farms,0.0,"Section 4.3, band receivers still separable with both farms"
+both_farms_max_separable_over_masters,0.0,Largest number of separable receivers with both farms
+both_farms_n_masters,31.0,Number of master stations tested with both farms

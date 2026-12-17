@@ -1,0 +1,29 @@
+quantity,value,description
+mean_cc_object_amplitude_30pc,0.8136202404890757,Sec. 3.1: mean CC 100-200 s with object-wave amplitude 30 %
+mean_cc_object_amplitude_40pc,0.8075730769961365,Sec. 3.1: mean CC 100-200 s with object-wave amplitude 40 %
+mean_cc_object_amplitude_50pc,0.8012995549914768,Sec. 3.1: mean CC 100-200 s with object-wave amplitude 50 %
+mean_cc_object_amplitude_60pc,0.7952419251771354,Sec. 3.1: mean CC 100-200 s with object-wave amplitude 60 %
+amplitude_cc_low,0.7952419251771354,Minimum fit over the amplitude sweep
+amplitude_cc_high,0.8136202404890757,Maximum fit over the amplitude sweep
+cc_wide_vs_narrow_hologram_150s,0.9444446230685766,Sec. 3.1 (Filter width): CC of the 80 % and 20 % filter holograms at 150 s
+cc_simulation_vs_wide_hologram_150s,0.8247458558764997,Sec. 3.1 (Filter width): CC of the simulated and recorded 80 % holograms
+group_velocity_p5_100s_percent,-1.8717545716866224,"Sec. 5: 5th percentile of the group velocity relative to the mean, 100 s"
+group_velocity_p95_100s_percent,1.9695006805226796,"Sec. 5: 95th percentile of the group velocity relative to the mean, 100 s"
+cc_amplitude_velocity_100s,-0.36570683404925847,"Sec. 5: CC of peak group amplitude and group velocity, 100 s"
+cc_amplitude_velocity_simulation_100s,-0.5985579711195453,"Sec. 5 (supports, not quoted): the same CC for the broadband simulation with the two scatterers, 100 s"
+group_velocity_spread_simulation_100s_percent,0.7447947480451216,"Sec. 5 (supports, not quoted): half the 5-95 % range of the simulated group velocities, 100 s"
+group_velocity_spread_1d_100s_percent,0.2873965398347217,"Sec. 5 (supports, not quoted): the same for the 1D PREM synthetics (no scatterers), 100 s"
+group_velocity_p5_125s_percent,-1.2467061504444255,"Sec. 5: 5th percentile of the group velocity relative to the mean, 125 s"
+group_velocity_p95_125s_percent,1.400660831548599,"Sec. 5: 95th percentile of the group velocity relative to the mean, 125 s"
+cc_amplitude_velocity_125s,-0.6078474349732876,"Sec. 5: CC of peak group amplitude and group velocity, 125 s"
+cc_amplitude_velocity_simulation_125s,-0.8288379456574845,"Sec. 5 (supports, not quoted): the same CC for the broadband simulation with the two scatterers, 125 s"
+group_velocity_spread_simulation_125s_percent,0.6490996762378783,"Sec. 5 (supports, not quoted): half the 5-95 % range of the simulated group velocities, 125 s"
+group_velocity_spread_1d_125s_percent,0.3202431129229155,"Sec. 5 (supports, not quoted): the same for the 1D PREM synthetics (no scatterers), 125 s"
+group_velocity_p5_150s_percent,-1.6739928769095227,"Sec. 5: 5th percentile of the group velocity relative to the mean, 150 s"
+group_velocity_p95_150s_percent,1.7442420502636846,"Sec. 5: 95th percentile of the group velocity relative to the mean, 150 s"
+cc_amplitude_velocity_150s,-0.6787711419675747,"Sec. 5: CC of peak group amplitude and group velocity, 150 s"
+cc_amplitude_velocity_simulation_150s,-0.8732541255642596,"Sec. 5 (supports, not quoted): the same CC for the broadband simulation with the two scatterers, 150 s"
+group_velocity_spread_simulation_150s_percent,0.8740573352517056,"Sec. 5 (supports, not quoted): half the 5-95 % range of the simulated group velocities, 150 s"
+group_velocity_spread_1d_150s_percent,0.26005680989473084,"Sec. 5 (supports, not quoted): the same for the 1D PREM synthetics (no scatterers), 150 s"
+velocity_cc_low,-0.6787711419675747,"Discussion, lower end of the observed correlation range"
+velocity_cc_high,-0.36570683404925847,"Discussion, upper end of the observed correlation range"

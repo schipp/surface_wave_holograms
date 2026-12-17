@@ -1,0 +1,4 @@
+quantity,value,description
+n_outlier_stations,4.0,"Sec. 3.2, Fig. 6: stations removed as local amplitude outliers (master GDT)"
+n_stations_kept,4902.0,"Sec. 3.2, Fig. 6: stations shown and used for the CC (master GDT)"
+cc_hologram_recorded_vs_simulated,0.6416191831687685,"Sec. 3.2, CC of the recorded and simulated correlation holograms, master GDT"

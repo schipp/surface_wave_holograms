@@ -1,0 +1,8 @@
+quantity,value,description
+mean_cc_panel_a,0.75452054,Sec. 3.1 and Fig. 5a: mean CC (100-200 s) of Cape Verde
+mean_cc_panel_b,0.80128527,Sec. 3.1 and Fig. 5b: mean CC (100-200 s) of Cape Verde + Canary
+mean_cc_panel_c,0.7043028,Sec. 3.1 and Fig. 5c: mean CC (100-200 s) of Cape Verde + Canary + Azores + Fernando de Noronha
+mean_cc_panel_d,0.3650337,Sec. 3.1 and Fig. 5d: mean CC (100-200 s) of Azores
+mean_cc_panel_e,0.28790578,Sec. 3.1 and Fig. 5e: mean CC (100-200 s) of Azores + Fernando de Noronha
+mean_cc_panel_f,0.24007821,Sec. 3.1 and Fig. 5f: mean CC (100-200 s) of Azores + Fernando de Noronha + Great Meteor + Ascension
+mean_cc_without_closest_max,0.3650337,"Sec. 3.1: best mean CC without Cape Verde and Canary, Fig. 5d-f"

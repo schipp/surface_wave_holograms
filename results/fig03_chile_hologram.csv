@@ -1,0 +1,8 @@
+quantity,value,description
+n_usable_records,1297.0,Records available before period selection
+n_excluded_usable_150s,192.0,Exclusions among usable records
+n_stations,1548.0,Sec. 3.1 and Data availability: target stations before download and processing
+n_stations_kept_150s,1105.0,Sec. 3.1 and Fig. 3 caption: stations after outlier removal at 150 s
+n_stations_removed_150s,443.0,Sec. 3.1: target stations unavailable or rejected at 150 s
+mean_group_velocity_150s_km_s,3.7003152825635883,Sec. 3.1: average group velocity at 150 s
+cc_recorded_vs_simulated_150s,0.8084764335455152,Sec. 3.1: CC of recorded and simulated peak group amplitudes at 150 s

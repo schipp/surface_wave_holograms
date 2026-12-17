@@ -1,0 +1,21 @@
+[project]
+name = "surface-wave-holograms"
+version = "1.0.0"
+description = "Code to reproduce the figures and numbers of 'Surface-Wave Holograms in Dense Arrays and Their Source-Structure Ambiguity' by Schippkus, Kolinsky and Hadziioannou."
+readme = "README.md"
+requires-python = "==3.15.*"
+dependencies = [
+    "cartopy>=0.26.0",
+    "cmcrameri==2.0.2",
+    "cmocean>=4.0.3",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.17.2",
+    "numpy>=2.5.4",
+    "obspy>=1.5.1",
+    "pandas>=3.1.1",
+    "pyproj>=3.8.0",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+]

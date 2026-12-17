@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Surface-wave holograms in dense arrays: code to reproduce the figures and numbers"
+type: software
+license: MIT
+authors:
+  - family-names: Schippkus
+    given-names: Sven
+    orcid: "https://orcid.org/0000-0002-8504-6811"
+    affiliation: "Department of Earth System Sciences, Geophysics, University of Hamburg"
+  - family-names: Kolínský
+    given-names: Petr
+    orcid: "https://orcid.org/0000-0003-3573-8497"
+    affiliation: "Institute of Geophysics, Czech Academy of Sciences"
+preferred-citation:
+  type: unpublished
+  title: "Surface-Wave Holograms in Dense Arrays and Their Source–Structure Ambiguity"
+  authors:
+    - family-names: Schippkus
+      given-names: Sven
+      orcid: "https://orcid.org/0000-0002-8504-6811"
+    - family-names: Kolínský
+      given-names: Petr
+      orcid: "https://orcid.org/0000-0003-3573-8497"
+    - family-names: Hadziioannou
+      given-names: Céline
+      orcid: "https://orcid.org/0000-0002-5312-2226"

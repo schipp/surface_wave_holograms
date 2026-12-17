@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+!data/omv/
+data/omv/*
+!data/omv/SHA256SUMS
+*.npz

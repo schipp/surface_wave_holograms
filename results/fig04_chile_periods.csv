@@ -1,0 +1,40 @@
+quantity,value,description
+cc_map_50s,0.35888852804276206,Fig. 4e: CC of recorded and simulated peak group amplitudes at 50 s
+cc_map_100s,0.8100883111706779,Fig. 4f: CC of recorded and simulated peak group amplitudes at 100 s
+cc_map_150s,0.8084784612319571,Fig. 4g: CC of recorded and simulated peak group amplitudes at 150 s
+cc_map_200s,0.7460183552157446,Fig. 4h: CC of recorded and simulated peak group amplitudes at 200 s
+cc_50s,0.35888852804276206,Sec. 3.1: CC at 50 s (10 s grid)
+cc_60s,0.45242048100440746,Sec. 3.1: CC at 60 s (10 s grid)
+cc_70s,0.539086733940943,Sec. 3.1: CC at 70 s (10 s grid); Sec. 5: the fit decreases below 80 s
+cc_80s,0.7081463277103286,Sec. 3.1: CC at 80 s (10 s grid)
+cc_90s,0.7595947385405168,Sec. 3.1: CC at 90 s (10 s grid)
+cc_100s,0.8100883111706779,Sec. 3.1: CC at 100 s (10 s grid)
+cc_110s,0.8215960340816697,Sec. 3.1: CC at 110 s (10 s grid)
+cc_120s,0.831523335678726,Sec. 3.1: CC at 120 s (10 s grid)
+cc_130s,0.8307851035860542,Sec. 3.1: CC at 130 s (10 s grid)
+cc_140s,0.8090112655595959,Sec. 3.1: CC at 140 s (10 s grid)
+cc_150s,0.8084784612319571,Sec. 3.1: CC at 150 s (10 s grid)
+cc_160s,0.7981070959969749,Sec. 3.1: CC at 160 s (10 s grid)
+cc_170s,0.8079764138545389,Sec. 3.1: CC at 170 s (10 s grid)
+cc_180s,0.8047631967166429,Sec. 3.1: CC at 180 s (10 s grid)
+cc_190s,0.796222935226193,Sec. 3.1: CC at 190 s (10 s grid)
+cc_200s,0.7460183552157446,Sec. 3.1: CC at 200 s (10 s grid)
+cc_std_50s,0.08644014049173034,Sec. 3.1: block-bootstrap standard deviation of the CC at 50 s
+cc_std_60s,0.0977675919442923,Sec. 3.1: block-bootstrap standard deviation of the CC at 60 s
+cc_std_70s,0.070732290866285,Sec. 3.1: block-bootstrap standard deviation of the CC at 70 s
+cc_std_80s,0.08002595408029187,Sec. 3.1: block-bootstrap standard deviation of the CC at 80 s
+cc_std_90s,0.08367455609380094,Sec. 3.1: block-bootstrap standard deviation of the CC at 90 s
+cc_std_100s,0.0700888334839704,Sec. 3.1: block-bootstrap standard deviation of the CC at 100 s
+cc_std_110s,0.06152552588335375,Sec. 3.1: block-bootstrap standard deviation of the CC at 110 s
+cc_std_120s,0.05132576583275137,Sec. 3.1: block-bootstrap standard deviation of the CC at 120 s
+cc_std_130s,0.04302033683708244,Sec. 3.1: block-bootstrap standard deviation of the CC at 130 s
+cc_std_140s,0.044223260466039443,Sec. 3.1: block-bootstrap standard deviation of the CC at 140 s
+cc_std_150s,0.041975917854596055,Sec. 3.1: block-bootstrap standard deviation of the CC at 150 s
+cc_std_160s,0.0379905792292974,Sec. 3.1: block-bootstrap standard deviation of the CC at 160 s
+cc_std_170s,0.03707972803414822,Sec. 3.1: block-bootstrap standard deviation of the CC at 170 s
+cc_std_180s,0.03663975552126536,Sec. 3.1: block-bootstrap standard deviation of the CC at 180 s
+cc_std_190s,0.038478500613701797,Sec. 3.1: block-bootstrap standard deviation of the CC at 190 s
+cc_std_200s,0.046860433402347836,Sec. 3.1: block-bootstrap standard deviation of the CC at 200 s
+cc_min_80_200s,0.7081463277103286,Sec. 3.1: lowest CC between 80 and 200 s
+cc_max_80_200s,0.831523335678726,Sec. 3.1: highest CC between 80 and 200 s
+period_cc_max_s,120.0,Sec. 3.1: period of the highest CC

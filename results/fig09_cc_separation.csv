@@ -1,0 +1,16 @@
+quantity,value,description
+half_coherence_length_km,2.2727272727272725,"Sec. 4.3, Fig. 9 caption: exclusion radius L_c/2 around the master station"
+zero_lag_band_km,3.0,"Sec. 4.3, Fig. 9 caption: zero-lag band in path difference"
+zero_lag_band_s,6.0,"Sec. 4.3, Fig. 9 caption: zero-lag band in lapse time"
+direct_wave_exponent_data,0.5284180665391167,"Sec. 4.3: exponent n of the direct-wave reference a d^-n, field data"
+direct_wave_exponent_sim,0.009085575084399762,Sec. 4.3: exponent n of the reference fitted to the simulation
+n_stations_kept,4902.0,"Sec. 4.3, Fig. 9: stations after outlier removal (master GDT)"
+n_stations_separable,1688.0,"Sec. 4.3, Fig. 9: separable kept stations"
+separable_fraction,0.3443492452060384,Sec. 4.3 and Discussion: separable fraction
+cc_full_data_vs_sim,0.6495120041456077,"Sec. 4.3: CC of the hologram over all lapse times, data vs simulation, beyond L_c/2"
+cc_difference_data_vs_sim,0.7617267695603291,"Sec. 4.3: CC of the branch difference D, data vs simulation, beyond L_c/2"
+cc_structure_data_vs_sim,0.07266855970152113,"Fig. 9c, f: CC of the structure hologram, data vs simulation, separable stations"
+structure_median_data,1.0077341964124504,"Sec. 4.3: the field-data structure hologram scatters around the direct wave (median, separable stations)"
+structure_local_std_log_data,0.49321620164014757,"Sec. 4.3: station-to-station std of log S, field data"
+structure_local_factor_data,1.6375745294183572,"Sec. 4.3: typical factor between neighbouring stations, exp(std of log S)"
+structure_local_std_log_sim,0.01384240017224455,"Sec. 4.3: station-to-station std of log S, simulation (S is flat)"

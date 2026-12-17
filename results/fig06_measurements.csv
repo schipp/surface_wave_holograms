@@ -1,0 +1,62 @@
+quantity,value,description
+filter_low_hz,1.0450000000000002,Sec. 2 and 3.2: lower half-maximum edge of the correlation filter
+filter_high_hz,1.155,Sec. 2 and 3.2: upper half-maximum edge of the correlation filter
+filter_half_width_percent,5.0,Sec. 3.2: half-width of the filter around 1.1 Hz
+coherence_length_km,4.545454545454545,Sec. 2: coherence length L_c = c / FWHM of the 1.1 Hz band
+wavelength_km,0.45454545454545453,Sec. 3.2: wavelength at 1.1 Hz and 0.5 km/s
+coherence_time_s,9.09090909090909,Sec. 3.2: coherence time 1 / FWHM
+envelope_sigma_s,3.4071022750777735,Sec. 4.3: standard deviation of the filtered envelope
+n_stations,4906.0,Sec. 3.2: receivers in the GDT gather (deployment total includes a station without correlations)
+aperture_km,19.334026148528253,"Sec. 2: aperture of the nodal deployment, largest distance between two nodes"
+extent_x_km,19.279798639628414,Sec. 2: east-west extent of the deployment
+extent_y_km,13.41787089585252,Sec. 2: north-south extent of the deployment
+cc_hologram_gdt_amplitude_2,0.620102591865892,"Sec. 3.2: CC of recorded and simulated holograms (GDT), turbine amplitude 2 x virtual-source wave"
+cc_hologram_gdt_amplitude_4,0.6373158688116013,"Sec. 3.2: CC of recorded and simulated holograms (GDT), turbine amplitude 4 x virtual-source wave"
+cc_hologram_gdt_amplitude_8,0.6416191831687685,"Sec. 3.2: CC of recorded and simulated holograms (GDT), turbine amplitude 8 x virtual-source wave"
+cc_hologram_gdt_amplitude_16,0.642090443406243,"Sec. 3.2: CC of recorded and simulated holograms (GDT), turbine amplitude 16 x virtual-source wave"
+amplitude_range_factor,8.0,Sec. 3.2: range of turbine amplitudes tested
+cc_gdt_amplitude_min,0.620102591865892,"Section 3.2, weakest fit"
+cc_gdt_amplitude_max,0.642090443406243,"Section 3.2, strongest fit"
+cc_hologram_recorded_GDT_simulated_GDT,0.6416191831687685,Recorded hologram at GDT compared with the simulation for GDT
+cc_hologram_recorded_GDT_simulated_CSO,-0.16734564087246856,Recorded hologram at GDT compared with the simulation for CSO
+cc_hologram_recorded_GDT_simulated_AJC,-0.20882730005922936,Recorded hologram at GDT compared with the simulation for AJC
+cc_hologram_recorded_GDT_simulated_GUQ,-0.2294577360844236,Recorded hologram at GDT compared with the simulation for GUQ
+cc_hologram_recorded_GDT_simulated_CUH,-0.13050025977949387,Recorded hologram at GDT compared with the simulation for CUH
+cc_hologram_recorded_CSO_simulated_GDT,-0.11642415170636279,Recorded hologram at CSO compared with the simulation for GDT
+cc_hologram_recorded_CSO_simulated_CSO,0.5162111930806954,Recorded hologram at CSO compared with the simulation for CSO
+cc_hologram_recorded_CSO_simulated_AJC,-0.12470859770828906,Recorded hologram at CSO compared with the simulation for AJC
+cc_hologram_recorded_CSO_simulated_GUQ,0.3784705558962894,Recorded hologram at CSO compared with the simulation for GUQ
+cc_hologram_recorded_CSO_simulated_CUH,0.4659996665941111,Recorded hologram at CSO compared with the simulation for CUH
+cc_hologram_recorded_AJC_simulated_GDT,-0.2544511407969149,Recorded hologram at AJC compared with the simulation for GDT
+cc_hologram_recorded_AJC_simulated_CSO,-0.24987071556673468,Recorded hologram at AJC compared with the simulation for CSO
+cc_hologram_recorded_AJC_simulated_AJC,0.6258453101239009,Recorded hologram at AJC compared with the simulation for AJC
+cc_hologram_recorded_AJC_simulated_GUQ,-0.20044704333203914,Recorded hologram at AJC compared with the simulation for GUQ
+cc_hologram_recorded_AJC_simulated_CUH,-0.3317323877142494,Recorded hologram at AJC compared with the simulation for CUH
+cc_hologram_recorded_GUQ_simulated_GDT,-0.061500076551623144,Recorded hologram at GUQ compared with the simulation for GDT
+cc_hologram_recorded_GUQ_simulated_CSO,0.3112928209268447,Recorded hologram at GUQ compared with the simulation for CSO
+cc_hologram_recorded_GUQ_simulated_AJC,-0.23467591912295996,Recorded hologram at GUQ compared with the simulation for AJC
+cc_hologram_recorded_GUQ_simulated_GUQ,0.5999661378203934,Recorded hologram at GUQ compared with the simulation for GUQ
+cc_hologram_recorded_GUQ_simulated_CUH,0.45421884770961735,Recorded hologram at GUQ compared with the simulation for CUH
+cc_hologram_recorded_CUH_simulated_GDT,-0.0773823378828501,Recorded hologram at CUH compared with the simulation for GDT
+cc_hologram_recorded_CUH_simulated_CSO,0.4799509102252735,Recorded hologram at CUH compared with the simulation for CSO
+cc_hologram_recorded_CUH_simulated_AJC,-0.24999861115387106,Recorded hologram at CUH compared with the simulation for AJC
+cc_hologram_recorded_CUH_simulated_GUQ,0.4692199374568586,Recorded hologram at CUH compared with the simulation for GUQ
+cc_hologram_recorded_CUH_simulated_CUH,0.5564622248401414,Recorded hologram at CUH compared with the simulation for CUH
+sparse_250m_n_stations,1581.0,Sec. 3.2: stations kept at 0.25 km minimum spacing (GDT)
+sparse_250m_cc_snapshot,0.06246674497292936,"Sec. 3.2: CC of interpolated and recorded snapshot at +10 s, 0.25 km spacing"
+sparse_250m_cc_hologram,0.8323975933406482,"Sec. 3.2: CC of interpolated and recorded hologram, 0.25 km spacing"
+sparse_500m_n_stations,467.0,Sec. 3.2: stations kept at 0.5 km minimum spacing (GDT)
+sparse_500m_cc_snapshot,-0.07866287213632044,"Sec. 3.2: CC of interpolated and recorded snapshot at +10 s, 0.5 km spacing"
+sparse_500m_cc_hologram,0.7914204640994947,"Sec. 3.2: CC of interpolated and recorded hologram, 0.5 km spacing"
+sparse_750m_n_stations,229.0,Sec. 3.2: stations kept at 0.75 km minimum spacing (GDT)
+sparse_750m_cc_snapshot,-0.043128449660227976,"Sec. 3.2: CC of interpolated and recorded snapshot at +10 s, 0.75 km spacing"
+sparse_750m_cc_hologram,0.7705794924868377,"Sec. 3.2: CC of interpolated and recorded hologram, 0.75 km spacing"
+sparse_1000m_n_stations,134.0,Sec. 3.2: stations kept at 1.0 km minimum spacing (GDT)
+sparse_1000m_cc_snapshot,-0.03593833700178467,"Sec. 3.2: CC of interpolated and recorded snapshot at +10 s, 1.0 km spacing"
+sparse_1000m_cc_hologram,0.717011823492042,"Sec. 3.2: CC of interpolated and recorded hologram, 1.0 km spacing"
+sparse_1500m_n_stations,67.0,Sec. 3.2: stations kept at 1.5 km minimum spacing (GDT)
+sparse_1500m_cc_snapshot,-0.03216827124807368,"Sec. 3.2: CC of interpolated and recorded snapshot at +10 s, 1.5 km spacing"
+sparse_1500m_cc_hologram,0.6834898018145004,"Sec. 3.2: CC of interpolated and recorded hologram, 1.5 km spacing"
+sparse_max_abs_cc_snapshot,0.07866287213632044,Sec. 3.2: largest |CC| of the interpolated snapshots
+sparse_min_cc_hologram,0.6834898018145004,Sec. 3.2: smallest CC of the interpolated holograms
+sparse_max_cc_hologram,0.8323975933406482,Sec. 3.2: largest CC of the interpolated holograms

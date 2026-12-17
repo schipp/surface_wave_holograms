@@ -1,0 +1,5 @@
+quantity,value,description
+scatterer_max_abs_difference,8.282117214264417e-10,"Sec. 4.1, Fig. 7d: the difference between the causal and anti-causal holograms of a scatterer vanishes (max |H+ - H-|, direct wave = 1)"
+scatterer_max_rel_dev_all_from_larger_branch,0.0,"Sec. 4.1, Fig. 7 (scatterer): the hologram over all lapse times is the larger of the two branch holograms (max |H / max(H-, H+) - 1| beyond L_c/2 from the master station)"
+isolated_source_max_rel_dev_all_from_larger_branch,0.0,"Sec. 4.1, Fig. 7 (isolated_source): the hologram over all lapse times is the larger of the two branch holograms (max |H / max(H-, H+) - 1| beyond L_c/2 from the master station)"
+both_max_rel_dev_all_from_larger_branch,0.0,"Sec. 4.1, Fig. 7 (both): the hologram over all lapse times is the larger of the two branch holograms (max |H / max(H-, H+) - 1| beyond L_c/2 from the master station)"

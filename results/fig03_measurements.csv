@@ -1,0 +1,43 @@
+quantity,value,description
+target_count,1548.0,Stations selected for the paper before the period-specific checks
+usable_count,1297.0,Records available after preprocessing
+missing_count,251.0,"No usable record, including gaps"
+rejected_150s_available,192.0,Usable records rejected at 150 s
+outlier_threshold_factor_150s,1.621137671528613,Sec. 3.1: amplitude factor of the 10-robust-sigma outlier threshold at 150 s
+n_removed_50s,353.0,Sec. 3.1: stations removed missing or rejected at 50 s
+n_removed_75s,383.0,Sec. 3.1: stations removed missing or rejected at 75 s
+n_removed_100s,408.0,Sec. 3.1: stations removed missing or rejected at 100 s
+n_removed_125s,395.0,Sec. 3.1: stations removed missing or rejected at 125 s
+n_removed_150s,443.0,Sec. 3.1: stations removed missing or rejected at 150 s
+n_removed_175s,454.0,Sec. 3.1: stations removed missing or rejected at 175 s
+n_removed_200s,462.0,Sec. 3.1: stations removed missing or rejected at 200 s
+n_removed_no_peak_150s,259.0,"Sec. 3.1: of the stations removed at 150 s, those without a valid peak, including missing traces"
+n_removed_amplitude_150s,159.0,"Sec. 3.1: of them, amplitude outliers (factor about 1.6)"
+n_removed_velocity_150s,56.0,"Sec. 3.1: of them, group-velocity outliers, partly also amplitude outliers"
+n_networks,78.0,Data availability: networks of the 1548 stations
+moment_magnitude_gcmt_tensor,7.336723773923017,"Abstract, Sec. 3.1: Mw of the GCMT moment tensor used for the synthetics"
+array_aperture_km,2965.170960225302,Sec. 3.1: largest distance between stations with coordinates
+array_extent_north_south_km,1780.108461160076,"Sec. 3.1: north-south extent of the station set, across the fringes"
+filter_low_mhz_150s,6.0,Sec. 2 and 3.1: lower half-maximum edge of the 150 s filter
+filter_high_mhz_150s,7.333333333333334,Sec. 2 and 3.1: upper half-maximum edge of the 150 s filter
+filter_centre_mhz_150s,6.666666666666667,Sec. 2 and 3.1: centre frequency at 150 s
+wavelength_150s_km,642.0,Sec. 2: wavelength at 150 s with the PREM phase velocity of 4.28 km/s
+coherence_length_150s_km,2775.236461922691,Sec. 2 and 3.1: coherence length L_c = U / FWHM at 150 s
+coherence_length_150s_wavelengths,4.322798227293911,Sec. 2: L_c in wavelengths at 150 s
+highest_fresnel_zone_150s,9.0,"Sec. 2: Fresnel zone of a path excess equal to L_c, zone n spanning (n-1) to n half wavelengths"
+coherence_length_100s_km,1923.5374489931314,"Sec. 3.1 (Choice of scatterers): L_c at 100 s, the path-excess limit of the candidates"
+coherence_length_150s_wide_filter_km,693.8091154806727,Sec. 3.1 (Filter width): L_c with the 80 % filter
+arrival_direction_difference_cape_verde_deg,7.660462029345354,Sec. 3.1: arrival direction of the Cape Verde object wave relative to the reference wave
+fringe_spacing_cape_verde_km,4805.363189165218,Sec. 3.1: fringe spacing of the Cape Verde object wave at 150 s
+path_excess_cape_verde_km,45.99162284486374,Sec. 3.1 (Filter width): path excess of the Cape Verde scatterer
+path_excess_cape_verde_half_wavelengths,0.14327608362885902,Sec. 3.1: path excess of Cape Verde in half wavelengths at 150 s; < 1 = first Fresnel zone
+cross_track_cape_verde_km,-585.3006343966921,Sec. 3.1: distance of Cape Verde from the great circle (negative: south-east of it)
+fresnel_half_width_cape_verde_km,1327.4354614638246,"Sec. 3.1: first-Fresnel-zone half-width at Cape Verde, 150 s"
+object_wave_delay_cape_verde_s,12.429109233362574,"Sec. 4.3: group delay of the Cape Verde object wave behind the direct wave at the array centre, 150 s (candidate for 'about 5 to 12 s')"
+arrival_direction_difference_canary_deg,5.417802691761011,Sec. 3.1: arrival direction of the Canary object wave relative to the reference wave
+fringe_spacing_canary_km,6791.978246736461,Sec. 3.1: fringe spacing of the Canary object wave at 150 s
+path_excess_canary_km,15.833175352376202,Sec. 3.1 (Filter width): path excess of the Canary scatterer
+path_excess_canary_half_wavelengths,0.04932453380802555,Sec. 3.1: path excess of Canary in half wavelengths at 150 s; < 1 = first Fresnel zone
+cross_track_canary_km,316.4475722701303,Sec. 3.1: distance of Canary from the great circle (negative: south-east of it)
+fresnel_half_width_canary_km,1244.3582301153285,"Sec. 3.1: first-Fresnel-zone half-width at Canary, 150 s"
+object_wave_delay_canary_s,4.278871972608489,"Sec. 4.3: group delay of the Canary object wave behind the direct wave at the array centre, 150 s (candidate for 'about 5 to 12 s')"
