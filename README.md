@@ -1,6 +1,6 @@
 # Surface-Wave Holograms in Dense Arrays and Their Source–Structure Ambiguity
 
-[![Figure 2. A plane reference wave and a circular scattered wave interfere, producing curved fringes in the surface-wave hologram.](figures/fig02_simple_hologram.png)](notebooks/fig02_simple_hologram.ipynb)
+[![Figure 3. Surface waves from the Chile earthquake recorded across Europe (left) and simulated (right). The lower panels show the holograms formed by the peak group amplitudes.](figures/fig03_chile_hologram.png)](notebooks/fig03_chile_hologram.ipynb)
 
 This repository accompanies [our paper](https://doi.org/PLACEHOLDER) by Sven Schippkus, Petr Kolínský and Céline Hadziioannou. The notebooks show how we produced the figures and calculated the values in the paper.
 
