@@ -34,7 +34,7 @@ Public seismic data centres provide the recordings and instrument responses for 
 
 ### Vienna Basin (Figures 6 and 9)
 
-Download the [ambient-noise correlations](https://doi.org/10.25592/uhhfdm.PLACEHOLDER) for 31 master stations and 4,906 receivers from the University of Hamburg Research Data Repository. Place the `correlations_*.npz` files in [data/omv/](data/omv).
+Download the [ambient-noise correlations](https://doi.org/10.25592/uhhfdm.22308) for 31 master stations and 4,906 receivers from the University of Hamburg Research Data Repository. Place the `correlations_*.npz` files in [data/omv/](data/omv).
 
 Figures 6 and 9 show the wavefield for master station GDT. By changing the master station we can follow how the arrival times change across the array and locate a second source of seismic noise.
 
