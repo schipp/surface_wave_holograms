@@ -1,0 +1,9 @@
+quantity,value,description
+n_candidate_hotspots,13.0,Sec. 3.1: candidate hotspots
+candidate_path_excess_max_km,1967.8906401406366,Sec. 3.1: largest path excess of the candidates
+candidate_distance_min_km,2254.3845814412907,Sec. 3.1: smallest distance of a candidate from source or array centre
+phase_scan_best_cc_min,0.7814133763313293,"Sec. 3.1: lowest best mean CC over scattering phases, locations re-adjusted"
+phase_scan_best_cc_max,0.8384239077568054,Sec. 3.1: highest best mean CC over scattering phases
+n_random_ge_pair,153.0,"Sec. 3.1: random configurations fitting as well as Cape Verde + Canary (of 40,000)"
+random_ge_pair_share_with_scatterer_in_first_fresnel_zone,0.9934640522875817,"Sec. 3.1: share of them with a scatterer within the first Fresnel zone at 150 s, path excess < lambda/2"
+random_ge_pair_closest_path_excess_max_km,346.91975060989535,Sec. 3.1: largest path excess of the closest scatterer among them

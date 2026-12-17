@@ -1,8 +1,15 @@
 quantity,value,description
-mean_cc_panel_a,0.75452054,Sec. 3.1 and Fig. 5a: mean CC (100-200 s) of Cape Verde
-mean_cc_panel_b,0.80128527,Sec. 3.1 and Fig. 5b: mean CC (100-200 s) of Cape Verde + Canary
-mean_cc_panel_c,0.7043028,Sec. 3.1 and Fig. 5c: mean CC (100-200 s) of Cape Verde + Canary + Azores + Fernando de Noronha
-mean_cc_panel_d,0.3650337,Sec. 3.1 and Fig. 5d: mean CC (100-200 s) of Azores
-mean_cc_panel_e,0.28790578,Sec. 3.1 and Fig. 5e: mean CC (100-200 s) of Azores + Fernando de Noronha
-mean_cc_panel_f,0.24007821,Sec. 3.1 and Fig. 5f: mean CC (100-200 s) of Azores + Fernando de Noronha + Great Meteor + Ascension
-mean_cc_without_closest_max,0.3650337,"Sec. 3.1: best mean CC without Cape Verde and Canary, Fig. 5d-f"
+mean_cc_panel_a,0.7545205354690552,Sec. 3.1 and Fig. 5a: mean CC (100-200 s) of Cape Verde
+mean_cc_panel_b,0.8012852668762207,Sec. 3.1 and Fig. 5b: mean CC (100-200 s) of Cape Verde + Canary
+mean_cc_panel_c,0.7043027877807617,Sec. 3.1 and Fig. 5c: mean CC (100-200 s) of Cape Verde + Canary + Azores + Fernando de Noronha
+mean_cc_panel_d,0.36503368616104126,Sec. 3.1 and Fig. 5d: mean CC (100-200 s) of Azores
+mean_cc_panel_e,0.2879057824611664,Sec. 3.1 and Fig. 5e: mean CC (100-200 s) of Azores + Fernando de Noronha
+mean_cc_panel_f,0.24007821083068848,Sec. 3.1 and Fig. 5f: mean CC (100-200 s) of Azores + Fernando de Noronha + Great Meteor + Ascension
+mean_cc_without_closest_max,0.36503368616104126,"Sec. 3.1: best mean CC without Cape Verde and Canary, Fig. 5d-f"
+n_random_per_k,10000.0,Sec. 3.1 and Fig. 5 caption: random configurations per number of scatterers
+n_random_total,40000.0,Fig. 5h: random configurations of one to four scatterers
+share_random_ge_pair_percent,0.3825,Sec. 3.1: share of random configurations fitting as well as Cape Verde + Canary
+share_random_ge_pair_k1_percent,0.0,Fig. 5h: share for 1 scatterer(s)
+share_random_ge_pair_k2_percent,0.43,Fig. 5h: share for 2 scatterer(s)
+share_random_ge_pair_k3_percent,0.59,Fig. 5h: share for 3 scatterer(s)
+share_random_ge_pair_k4_percent,0.51,Fig. 5h: share for 4 scatterer(s)
